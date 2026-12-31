@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=e9a7860a-f946-4eed-9d53-12f2ad727bcf
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الدفع — Future Chain</title>
+<meta name="description" content="صفحة دفع تجريبية في Future Chain: بتشرح الخطوات ومش بتستقبل أي بيانات كارت حقيقية.">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0D1117">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="trial-bar">وضع تجريبي — <strong>مفيش دفع حقيقي</strong>. أي بيانات تكتبها هنا مش بتتبعت ومش بتتخزن.</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a aria-label='Future Chain' class='brand' href='/'>
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0D1117"/><rect x="17" y="35" width="7" height="13" rx="3.5" fill="#00A98F"/><rect x="28.5" y="27" width="7" height="21" rx="3.5" fill="#00A98F"/><rect x="40" y="18" width="7" height="30" rx="3.5" fill="#00A98F"/><circle cx="43.5" cy="14" r="3" fill="#FFB020"/></svg>
+      <span class="name"><span class="lock"><span class="w1">FUTURE</span><span class="w2">CHAIN</span></span><span class="tag">شرائح وتعبئة رصيد</span></span>
+    </a>
+    <nav class="nav">
+      <a href='/'>الرئيسية</a>
+      <a href='/order'>اطلب</a>
+      <a href='/#how'>كيف يعمل</a>
+      <a href='/#pay'>الدفع</a>
+    </nav>
+    <a class="btn btn-wa head-wa" target="_blank" rel="noopener" href="https://wa.me/966511090991" aria-label="تواصل معانا على واتساب"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.97L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2m0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.17 8.17 0 0 1-1.25-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.21-8.25 8.21m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29"/></svg><span class="wa-label">واتساب</span></a>
+    <a class='btn btn-ghost head-cta' href='/order'>رجوع</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap page-head">
+    <h1>إتمام الطلب</h1>
+    <p>راجع طلبك، اختار طريقة الدفع، وأكّد. الصفحة دي تجريبية بالكامل.</p>
+  </div>
+
+  <div class="wrap">
+    <form class="order-layout" id="checkoutForm" novalidate>
+      <div>
+        <div class="notice dark">
+          <b>وضع تجريبي — مفيش دفع حقيقي</b>
+          الصفحة دي بتوريك شكل الدفع بس. مفيش أي بيانات بتتبعت لأي مكان، ومفيش أي حاجة بتتخزن. من فضلك <b>متكتبش رقم كارت حقيقي</b> ولا بيانات بنك حقيقية.
+        </div>
+
+        <section class="panel">
+          <h2><span class="n">١</span> طريقة الدفع</h2>
+          <div class="choices">
+            <label class="choice">
+              <input type="radio" name="method" value="card" checked>
+              <span class="tick"></span>
+              <span class="txt"><b>فيزا / ماستركارد</b><span>وضع تجريبي — الحقول للشكل فقط</span></span>
+            </label>
+            <label class="choice">
+              <input type="radio" name="method" value="stcpay">
+              <span class="tick"></span>
+              <span class="txt"><b>STC Pay</b><span>تحويل على رقم المحفظة</span></span>
+            </label>
+            <label class="choice">
+              <input type="radio" name="method" value="bank">
+              <span class="tick"></span>
+              <span class="txt"><b>تحويل بنكي</b><span>حوالة على حساب المتجر</span></span>
+            </label>
+          </div>
+        </section>
+
+        <section class="panel" id="cardPanel">
+          <h2><span class="n">٢</span> بيانات البطاقة <span class="small muted" style="font-weight:400">(تجريبي)</span></h2>
+          <div class="notice">
+            <b>متكتبش بيانات كارت حقيقي</b>
+            استخدم أرقام التجربة اللي تحت بس. البيانات بتتمسح أول ما تضغط تأكيد، ومش بتتبعت ولا بتتخزن.
+          </div>
+          <div class="testcards">
+            <p>وضع تجريبي — مفيش دفع حقيقي، وأرقام التجربة دي بس اللي بتتقبل.</p>
+            <div class="tc"><span>Visa</span><code dir="ltr">4242 4242 4242 4242</code></div>
+            <div class="tc"><span>Mastercard</span><code dir="ltr">5555 5555 5555 4444</code></div>
+            <p class="tc-note">أي تاريخ انتهاء في المستقبل، وأي CVC من ٣ أرقام.</p>
+          </div>
+          <div class="field">
+            <label for="cardName">الاسم على البطاقة</label>
+            <input id="cardName" name="cardName" type="text" autocomplete="off" placeholder="الاسم زي ما هو على الكارت">
+          </div>
+          <div class="field">
+            <label for="cardNumber">رقم البطاقة</label>
+            <input id="cardNumber" name="cardNumber" type="text" inputmode="numeric" autocomplete="off" placeholder="0000 0000 0000 0000">
+          </div>
+          <div class="grid-2">
+            <div class="field"><label for="cardExpiry">تاريخ الانتهاء</label><input id="cardExpiry" name="cardExpiry" type="text" inputmode="numeric" autocomplete="off" placeholder="MM/YY"></div>
+            <div class="field"><label for="cardCvv">CVV</label><input id="cardCvv" name="cardCvv" type="text" inputmode="numeric" autocomplete="off" placeholder="123"></div>
+          </div>
+        </section>
+
+        <section class="panel" id="stcPanel" hidden>
+          <h2><span class="n">٢</span> الدفع بـ STC Pay</h2>
+          <p class="small">في التشغيل الحقيقي الخطوات بتكون كده:</p>
+          <ol class="small" style="padding-inline-start:20px;margin:0 0 10px">
+            <li>تبعت طلبك، ويوصلك رقم محفظة STC Pay الخاصة بالمتجر على واتساب.</li>
+            <li>تحوّل المبلغ من تطبيق STC Pay.</li>
+            <li>تبعت صورة الإيصال، ويتم تفعيل الطلب.</li>
+          </ol>
+          <p class="hint">رقم المحفظة مش منشور على الموقع — بيتحدد معاك وقت تأكيد الطلب.</p>
+        </section>
+
+        <section class="panel" id="bankPanel" hidden>
+          <h2><span class="n">٢</span> تحويل بنكي</h2>
+          <p class="small">في التشغيل الحقيقي الخطوات بتكون كده:</p>
+          <ol class="small" style="padding-inline-start:20px;margin:0 0 10px">
+            <li>تبعت طلبك، وتوصلك بيانات الحساب البنكي على واتساب.</li>
+            <li>تحوّل المبلغ، وتحتفظ بالإيصال.</li>
+            <li>تبعت الإيصال، ويتم تأكيد الطلب وتفعيله.</li>
+          </ol>
+          <p class="hint">بيانات الحساب مش منشورة على الموقع في النسخة التجريبية.</p>
+        </section>
+
+        <section class="panel">
+          <h2><span class="n">٣</span> بيانات التواصل</h2>
+          <div class="grid-2">
+            <div class="field"><label for="ckName">الاسم</label><input id="ckName" name="ckName" type="text" autocomplete="name" placeholder="اسمك"></div>
+            <div class="field"><label for="ckPhone">رقم الجوال</label><input id="ckPhone" name="ckPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx"></div>
+          </div>
+          <p class="hint">البيانات دي مش بتتبعت في الوضع التجريبي — الحقول للشكل بس.</p>
+        </section>
+
+        <p class="notice" id="ckError" hidden></p>
+        <button class="btn btn-primary btn-block btn-lg" type="submit">تأكيد الطلب (تجريبي)</button>
+        <p class="hint" style="text-align:center">مفيش أي مبلغ بيتخصم، ومفيش أي بيانات بتطلع من الصفحة.</p>
+      </div>
+
+      <aside class="total total-top">
+        <div class="total-row"><span class="lbl">الخدمة</span><span id="ckService" style="font-weight:700">—</span></div>
+        <div class="total-row"><span class="lbl">المشغل</span><span id="ckCarrier" style="font-weight:700">—</span></div>
+        <div class="total-row"><span class="lbl">شحن رصيد</span><span id="ckRecharge">—</span></div>
+        <div class="total-row"><span class="lbl">اشتراك</span><span id="ckAddon">—</span></div>
+        <div class="total-row" style="border-top:1px solid var(--line);padding-top:10px"><span class="lbl">الإجمالي</span><span class="val" id="ckTotal">—</span></div>
+        <p class="note" id="ckNote"></p>
+        <a class='btn btn-ghost btn-block' href='/order'>تعديل الطلب</a>
+      </aside>
+    </form>
+
+    <section class="panel" id="ckDone" hidden>
+      <div class="done">
+        <div class="big">✓</div>
+        <h2>تم الطلب</h2>
+        <p class="small muted">شكرًا يا <b id="doneName"></b>. ده رقم طلب تجريبي، والطلب مسجل على الشاشة بس — مفيش أي حاجة اتبعتت لأي مكان ومفيش أي مبلغ اتخصم.</p>
+        <ul class="sum" style="text-align:right;max-width:420px;margin:14px auto">
+          <li><span>رقم الطلب</span><span id="doneOrder">—</span></li>
+          <li><span>طريقة الدفع</span><span id="doneMethod">—</span></li>
+          <li><span>الإجمالي</span><span id="ckTotalCopy">—</span></li>
+          <li><span>البيانات المرسلة</span><span>لا شيء</span></li>
+        </ul>
+        <p class="hint">في التشغيل الحقيقي هتوصلك رسالة واتساب لتأكيد الطلب والسعر النهائي قبل أي دفع.</p>
+        <div class="wa-primary" style="max-width:420px;margin:0 auto 10px">
+          <a class="btn btn-wa btn-lg btn-block" id="waSendBtn" target="_blank" rel="noopener" href="https://wa.me/966511090991">ابعت الطلب على واتساب</a>
+          <p class="wa-note">هيفتح واتساب عندك والرسالة جاهزة — إنت اللي بتضغط إرسال، ومفيش حاجة بتتبعت لوحدها.</p>
+        </div>
+        <a class='btn btn-ghost' href='/'>رجوع للرئيسية</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap"><div class="foot-note" style="border-top:0;padding-top:0">نسخة تجريبية للمعاينة — مفيش دفع أو بيانات حقيقية. © 2026 Future Chain</div></div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="e9a7860a-f946-4eed-9d53-12f2ad727bcf" data-app-host="app.netlify.com" data-account-tier="free"></script>

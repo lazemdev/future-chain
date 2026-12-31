@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Future Chain">
+  <rect width="64" height="64" rx="16" fill="#0D1117"/>
+  <rect x="17" y="35" width="7" height="13" rx="3.5" fill="#00A98F"/>
+  <rect x="28.5" y="27" width="7" height="21" rx="3.5" fill="#00A98F"/>
+  <rect x="40" y="18" width="7" height="30" rx="3.5" fill="#00A98F"/>
+  <circle cx="43.5" cy="14" r="3" fill="#FFB020"/>
+</svg>

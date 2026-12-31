@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=e9a7860a-f946-4eed-9d53-12f2ad727bcf
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اطلب — Future Chain</title>
+<meta name="description" content="اطلب شريحة STC أو Zain، اشتراك، أو شحن رصيد من Future Chain — توصيل وتأكيد على واتساب.">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0D1117">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="trial-bar">موقع تجريبي للمعاينة — <strong>مفيش دفع حقيقي</strong> ومفيش بيانات بتتخزن أو بتتبعت لأي مكان.</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a aria-label='Future Chain' class='brand' href='/'>
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0D1117"/><rect x="17" y="35" width="7" height="13" rx="3.5" fill="#00A98F"/><rect x="28.5" y="27" width="7" height="21" rx="3.5" fill="#00A98F"/><rect x="40" y="18" width="7" height="30" rx="3.5" fill="#00A98F"/><circle cx="43.5" cy="14" r="3" fill="#FFB020"/></svg>
+      <span class="name"><span class="lock"><span class="w1">FUTURE</span><span class="w2">CHAIN</span></span><span class="tag">شرائح وتعبئة رصيد</span></span>
+    </a>
+    <nav class="nav">
+      <a href='/'>الرئيسية</a>
+      <a href='/order'>اطلب</a>
+      <a href='/#how'>كيف يعمل</a>
+      <a href='/#pay'>الدفع</a>
+    </nav>
+    <a class="btn btn-wa head-wa" target="_blank" rel="noopener" href="https://wa.me/966511090991" aria-label="تواصل معانا على واتساب"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.97L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2m0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.17 8.17 0 0 1-1.25-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.21-8.25 8.21m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29"/></svg><span class="wa-label">واتساب</span></a>
+    <a class='btn btn-ghost head-cta' href='/'>رجوع</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap page-head">
+    <h1>اطلب من Future Chain</h1>
+    <p>٣ اختيارات صغيرة ويظهر لك الإجمالي. السعر النهائي بيتأكد معاك على واتساب قبل الدفع.</p>
+  </div>
+
+  <div class="wrap">
+    <form class="order-layout" id="orderForm" novalidate>
+      <div>
+        <section class="panel">
+          <h2><span class="n">١</span> نوع الطلب</h2>
+          <div class="choices">
+            <label class="choice">
+              <input type="radio" name="type" value="sim" checked>
+              <span class="tick"></span>
+              <span class="txt"><b>شريحة SIM جديدة</b><span>STC أو Zain — بتتسجل باسمك</span></span>
+            </label>
+            <label class="choice">
+              <input type="radio" name="type" value="subscription">
+              <span class="tick"></span>
+              <span class="txt"><b>اشتراك</b><span>باقة على شريحتك — شهري أو ٣ أشهر أو سنة</span></span>
+            </label>
+            <label class="choice">
+              <input type="radio" name="type" value="recharge">
+              <span class="tick"></span>
+              <span class="txt"><b>شحن رصيد</b><span>STC أو Zain — بقيمة الرصيد</span></span>
+            </label>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2><span class="n">٢</span> المشغل</h2>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="carrier" value="STC" checked> STC</label>
+            <label class="chip"><input type="radio" name="carrier" value="Zain"> Zain</label>
+          </div>
+          <p class="hint" id="carrierHint">الشرائح والاشتراكات بتتوفر على STC وZain حسب المتاح وقت الطلب.</p>
+        </section>
+
+        <section class="panel" id="amountPanel" hidden>
+          <h2><span class="n">٣</span> قيمة الشحن</h2>
+          <div class="chips" id="amountChips">
+            <label class="chip"><input type="radio" name="amount" value="10"> ١٠ ريال</label>
+            <label class="chip"><input type="radio" name="amount" value="20" checked> ٢٠ ريال</label>
+            <label class="chip"><input type="radio" name="amount" value="30"> ٣٠ ريال</label>
+            <label class="chip"><input type="radio" name="amount" value="50"> ٥٠ ريال</label>
+            <label class="chip"><input type="radio" name="amount" value="100"> ١٠٠ ريال</label>
+          </div>
+          <p class="hint">الشحن بقيمة الرصيد نفسه، من غير أي زيادة.</p>
+        </section>
+
+        <section class="panel" id="termPanel" hidden>
+          <h2><span class="n">٣</span> مدة الاشتراك</h2>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="term" value="month" checked> شهر</label>
+            <label class="chip"><input type="radio" name="term" value="3months"> ٣ أشهر</label>
+            <label class="chip"><input type="radio" name="term" value="year"> سنة</label>
+          </div>
+          <p class="hint">سعر الباقة بيتأكد معاك على واتساب حسب الباقة اللي تختارها.</p>
+        </section>
+
+        <section class="panel" id="addonPanel">
+          <h2><span class="n">٣</span> اشتراك مع الشريحة (اختياري)</h2>
+          <label class="choice">
+            <input type="checkbox" name="addon" id="addonBox">
+            <span class="tick"></span>
+            <span class="txt"><b>أضف اشتراك على الشريحة</b><span>باقة مكالمات ونت — السعر عند التواصل</span></span>
+          </label>
+          <div class="field" id="addonTermField" hidden style="margin-top:12px">
+            <label for="addonTerm">مدة الاشتراك</label>
+            <select id="addonTerm" name="addonTerm">
+              <option value="month">شهر</option>
+              <option value="3months">٣ أشهر</option>
+              <option value="year">سنة</option>
+            </select>
+          </div>
+        </section>
+      </div>
+
+      <aside class="total" aria-live="polite">
+        <div class="total-row"><span class="lbl">الخدمة</span><span class="val" id="sumService" style="font-size:1rem">شريحة SIM — STC</span></div>
+        <div class="total-row"><span class="lbl">شحن رصيد</span><span id="sumRecharge">—</span></div>
+        <div class="total-row"><span class="lbl">اشتراك</span><span id="sumAddon">—</span></div>
+        <div class="total-row" style="border-top:1px solid var(--line);padding-top:10px"><span class="lbl">الإجمالي</span><span class="val" id="sumTotal">0 ريال</span></div>
+        <p class="note" id="sumNote">الشرائح والاشتراكات سعرها «عند التواصل» — بيتحدد معاك على واتساب قبل الدفع.</p>
+        <a class='btn btn-primary btn-block btn-lg' href='/checkout' id='continueBtn'>كمّل للدفع</a>
+        <div class="wa-primary">
+          <a class="btn btn-wa btn-block" id="waOrderBtn" target="_blank" rel="noopener" href="https://wa.me/966511090991">ابعت الطلب على واتساب</a>
+          <p class="wa-note">هيفتح واتساب برسالة فيها طلبك — إنت اللي بتضغط إرسال.</p>
+        </div>
+      </aside>
+    </form>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-note" style="border-top:0;padding-top:0">نسخة تجريبية للمعاينة — مفيش دفع أو بيانات حقيقية. © 2026 Future Chain</div>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="e9a7860a-f946-4eed-9d53-12f2ad727bcf" data-app-host="app.netlify.com" data-account-tier="free"></script>
