@@ -62,7 +62,7 @@
         out.note.textContent = 'سعر ' + NAMES[type] + (addon ? ' + الاشتراك' : '') + ' بيتحدد معاك على واتساب قبل الدفع.';
       }
 
-      var q = 'checkout.html?type=' + encodeURIComponent(type) +
+      var q = '../checkout/?type=' + encodeURIComponent(type) +
               '&carrier=' + encodeURIComponent(carrier) +
               (isRecharge ? '&amount=' + amount : '') +
               (isSub ? '&term=' + encodeURIComponent(val('term') || 'month') : '') +
